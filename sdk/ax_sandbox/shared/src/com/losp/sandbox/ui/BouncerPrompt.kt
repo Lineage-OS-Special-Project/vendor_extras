@@ -1,4 +1,4 @@
-package com.crdroid.sandbox.ui
+package com.losp.sandbox.ui
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutLinearInEasing

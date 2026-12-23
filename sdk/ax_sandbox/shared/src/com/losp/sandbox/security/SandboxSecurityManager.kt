@@ -1,4 +1,4 @@
-package com.crdroid.sandbox.security
+package com.losp.sandbox.security
 
 import android.content.Context
 import android.content.pm.PackageManager
